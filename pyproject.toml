@@ -1,0 +1,31 @@
+[project]
+name = "inventario"
+version = "0.1.0"
+description = "API REST para gestión de inventario con Flask y pipeline de testing completo."
+authors = [
+    { name = "Jair Fernando Orellano Collante", email = "jaifer1022@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+
+dependencies = [
+    "flask >=3.1.2,<4.0.0",
+    "flask-sqlalchemy >=3.1.1,<4.0.0",
+    "flask-paginate >=2024.4.12,<2025.0.0"
+]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.2"
+pytest-mock = "^3.15.1"
+coverage = "^7.11.0"
+behave = "^1.3.3"
+locust = "^2.42.1"
+pytest-cov = "^7.0.0"
+
+[tool.poetry]
+packages = [{ include = "inventario", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+

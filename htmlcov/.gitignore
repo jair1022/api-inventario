@@ -1,0 +1,15 @@
+# Entorno virtual de Poetry
+.venv/
+
+# Cache de pytest
+.pytest_cache/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de VSCode
+.vscode/
+
+# (Opcional) Base de datos local, solo si no se pide entregar
+# inventario.db
